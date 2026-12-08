@@ -424,6 +424,8 @@ dependencies = [
     { name = "psycopg", extra = ["binary"] },
     { name = "pymupdf" },
     { name = "python-docx" },
+    { name = "python-dotenv" },
+    { name = "requests" },
 ]
 
 [package.metadata]
@@ -432,6 +434,8 @@ requires-dist = [
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3.9" },
     { name = "pymupdf", specifier = ">=2.2" },
     { name = "python-docx", specifier = ">=1.2.0" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+    { name = "requests", specifier = ">=2.34.2" },
 ]
 
 [[package]]

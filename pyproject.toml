@@ -9,7 +9,10 @@ requires-python = ">=3.12"
 dependencies = [
     "fastapi[standard]>=0.165.0",
     "psycopg[binary]>=3.3.9",
-    "pymupdf>=2.2",
+    # 1.28.2 是最后一个提供 macOS x86_64（Intel Mac）wheel 的版本；
+    # 2.x 起只出 arm64 wheel，且会带上 onnxruntime（后者也没有 Intel wheel）。
+    # 代码只用 pymupdf.open / page.get_text()，1.28 与 2.x 行为一致。
+    "pymupdf>=1.28,<2",
     "python-docx>=1.2.0",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
